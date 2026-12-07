@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "versiontester",
+  "version": "${version}",
+  "name": "VersionTester",
+  "description": "Send release protocol version instead of snapshot protocol version to the server.",
+  "license": "LGPL-3.0-only",
+  "contact": {
+    "issues": "https://github.com/booky10/VersionTester/issues",
+    "sources": "https://github.com/booky10/VersionTester"
+  },
+  "authors": [
+    "booky10"
+  ],
+  "environment": "client",
+  "mixins": [
+    {
+      "config": "versiontest.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "*",
+    "java": ">=17"
+  }
+}

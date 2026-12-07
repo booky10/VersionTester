@@ -1,0 +1,18 @@
+pluginManagement {
+	val loomVersion = providers.gradleProperty("loom_version").get()
+
+	plugins {
+		id("net.fabricmc.fabric-loom") version loomVersion
+	}
+
+	repositories {
+		maven {
+			name = "Fabric"
+			url = uri("https://maven.fabricmc.net/")
+		}
+		mavenCentral()
+		gradlePluginPortal()
+	}
+}
+
+rootProject.name = "VersionTester"
