@@ -5,7 +5,7 @@ jobs:
   build:
     strategy:
       matrix:
-        java: [ 17 ]
+        java: [ 25 ]
         os: [ ubuntu-24.04 ]
 
     runs-on: ${{ matrix.os }}
